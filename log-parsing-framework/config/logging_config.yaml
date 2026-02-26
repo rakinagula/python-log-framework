@@ -1,0 +1,44 @@
+# Log Parsing Framework Configuration
+
+log_formats:
+  - name: "apache"
+    pattern: '(?P<ip>\S+) - (?P<user>\S+) \[(?P<timestamp>.*?)\] "(?P<request>.*?)" (?P<status>\d+) (?P<bytes>\d+)'
+  - name: "standard"
+    pattern: '(?P<timestamp>\S+) (?P<level>\S+) (?P<message>.*)'
+
+categories:
+  critical:
+    keywords: ["critical", "fatal", "emergency", "panic"]
+    severity: "high"
+  errors:
+    keywords: ["error", "err", "exception", "failed"]
+    severity: "high"
+  warnings:
+    keywords: ["warning", "warn", "deprecated"]
+    severity: "medium"
+  info:
+    keywords: ["info", "information"]
+    severity: "low"
+
+filters:
+  exclude_levels:
+    - "DEBUG"
+  keywords_to_monitor:
+    - "error"
+    - "exception"
+    - "failed"
+
+actions:
+  email:
+    enabled: false
+    recipients: ["admin@example.com"]
+    subject: "Log Alert"
+  restart_job:
+    enabled: false
+    services: ["app_service"]
+  log_file:
+    enabled: true
+    output_path: "logs/alerts.log"
+  webhook:
+    enabled: false
+    url: "http://localhost:5000/webhook"

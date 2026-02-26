@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "total_logs": 14,
+    "alert_count": 5,
+    "error_count": 4,
+    "warning_count": 2
+  },
+  "metrics": {
+    "total_logs": 14,
+    "error_count": 4,
+    "warning_count": 2,
+    "critical_count": 1,
+    "info_count": 7,
+    "debug_count": 0,
+    "error_percentage": 28.57142857142857,
+    "warning_percentage": 14.285714285714285,
+    "critical_percentage": 7.142857142857142
+  },
+  "alerts": [
+    {
+      "alert": true,
+      "severity": "MEDIUM",
+      "message": "ERROR detected: Failed to fetch data from API",
+      "action": "notify",
+      "timestamp": "2026-02-26T00:10:12.463057"
+    },
+    {
+      "alert": true,
+      "severity": "MEDIUM",
+      "message": "ERROR detected: Retry attempt 1 of 3",
+      "action": "notify",
+      "timestamp": "2026-02-26T00:10:12.463129"
+    },
+    {
+      "alert": true,
+      "severity": "MEDIUM",
+      "message": "ERROR detected: Retry attempt 2 of 3",
+      "action": "notify",
+      "timestamp": "2026-02-26T00:10:12.463144"
+    },
+    {
+      "alert": true,
+      "severity": "HIGH",
+      "message": "CRITICAL detected: System exception: NullPointerException",
+      "action": "notify",
+      "timestamp": "2026-02-26T00:10:12.463158"
+    },
+    {
+      "alert": true,
+      "severity": "MEDIUM",
+      "message": "ERROR detected: Connection timeout occurred",
+      "action": "notify",
+      "timestamp": "2026-02-26T00:10:12.463189"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+2023-10-01T12:00:00 INFO Application started successfully
+2023-10-01T12:00:01 INFO Loading configuration from config/logging_config.yaml
+2023-10-01T12:00:02 INFO Database connection established
+2023-10-01T12:00:05 WARNING Memory usage at 85%
+2023-10-01T12:00:10 ERROR Failed to fetch data from API
+2023-10-01T12:00:11 ERROR Retry attempt 1 of 3
+2023-10-01T12:00:12 ERROR Retry attempt 2 of 3
+2023-10-01T12:00:13 CRITICAL System exception: NullPointerException
+2023-10-01T12:00:14 INFO Recovery process initiated
+2023-10-01T12:00:20 INFO Recovery completed successfully
+2023-10-01T12:00:25 WARNING Cache hit rate below threshold
+2023-10-01T12:00:30 INFO Background job completed
+2023-10-01T12:00:35 ERROR Connection timeout occurred
+2023-10-01T12:00:40 INFO All systems operational
